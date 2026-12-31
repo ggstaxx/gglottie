@@ -7,8 +7,8 @@ import (
 	"runtime"
 	"time"
 
+	"github.com/ggstaxx/ggfx"
 	"github.com/ggstaxx/gglottie"
-	"github.com/ironpark/ggfx"
 	"github.com/ironpark/ggui"
 )
 
